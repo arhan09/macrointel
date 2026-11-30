@@ -1,6 +1,6 @@
 {
  "ml_output": {
-  "generated": "Tue Dec 01, 2026 03:31 IST",
+  "generated": "Tue Dec 01, 2026 04:44 IST",
   "regime": {
    "prediction": "Reflation",
    "probabilities": {
@@ -33,18 +33,18 @@
      "signal": "SCREEN \u00b7 no measured edge"
     },
     {
-     "name": "Titan",
-     "sector": "Consumer",
-     "signal": "SCREEN \u00b7 no measured edge"
-    },
-    {
      "name": "Bajaj Finance",
      "sector": "NBFC",
      "signal": "SCREEN \u00b7 no measured edge"
     },
     {
-     "name": "Hindalco",
-     "sector": "Metal",
+     "name": "Titan",
+     "sector": "Consumer",
+     "signal": "SCREEN \u00b7 no measured edge"
+    },
+    {
+     "name": "IndusInd Bank",
+     "sector": "Banking",
      "signal": "SCREEN \u00b7 no measured edge"
     }
    ],
@@ -266,7 +266,7 @@
    "stance": "CONSTRUCTIVE",
    "vals": {
     "nifty": 25607.2,
-    "brent21": -23.3,
+    "brent21": -23.4,
     "inr21": -3.0,
     "gilt21": 1.6
    }
@@ -620,8 +620,8 @@
   "horizons_long": {
    "10": {
     "ic": 0.0197,
-    "ic_se": 0.0177,
-    "t": 1.12,
+    "ic_se": 0.0178,
+    "t": 1.1,
     "bars": 983,
     "n_eff": 98.3,
     "hit": 50.0,
@@ -638,8 +638,8 @@
     },
     "model": "GradientBoosting",
     "tried": {
-     "GradientBoosting": 1.12,
-     "HistGradientBoosting": 0.56,
+     "GradientBoosting": 1.1,
+     "HistGradientBoosting": 0.51,
      "RandomForest": 0.5,
      "Ridge": 0.13
     },
@@ -725,115 +725,115 @@
     "features": "price + externalities (beta, Brent/INR sensitivity, Brent/INR/US10Y/DXY/VIX/India-VIX state)"
    },
    "30": {
-    "ic": 0.0445,
-    "ic_se": 0.0339,
+    "ic": 0.0468,
+    "ic_se": 0.0357,
     "t": 1.31,
     "bars": 887,
     "n_eff": 29.6,
-    "hit": 51.3,
+    "hit": 51.2,
     "n": 54137,
     "folds": 4,
     "H": 30,
     "skill": "none",
     "buckets": {
-     "top_mean": 5.46,
-     "top_hit": 72.8,
-     "bot_mean": -2.02,
-     "spread": 7.48,
-     "disp": 9.0
+     "top_mean": 4.91,
+     "top_hit": 70.0,
+     "bot_mean": -1.55,
+     "spread": 6.46,
+     "disp": 9.2
     },
-    "model": "HistGradientBoosting",
+    "model": "GradientBoosting",
     "tried": {
      "GradientBoosting": 1.31,
-     "HistGradientBoosting": 1.31,
-     "RandomForest": 0.94,
+     "HistGradientBoosting": 1.29,
+     "RandomForest": 0.93,
      "Ridge": 0.87
     },
     "top": [
      {
       "name": "Bajaj Finance",
-      "score": 0.1759,
+      "score": 0.1164,
       "pctl": 100
      },
      {
       "name": "Tata Steel",
-      "score": 0.1155,
+      "score": 0.0739,
       "pctl": 98
      },
      {
       "name": "IndusInd Bank",
-      "score": 0.0946,
+      "score": 0.0538,
       "pctl": 95
      },
      {
-      "name": "Nestle India",
-      "score": 0.0788,
+      "name": "Hindalco",
+      "score": 0.0355,
       "pctl": 93
      },
      {
-      "name": "Reliance",
-      "score": 0.061,
+      "name": "Nestle India",
+      "score": 0.0294,
       "pctl": 90
      },
      {
       "name": "HDFC Life",
-      "score": 0.0557,
+      "score": 0.0269,
       "pctl": 88
      },
      {
-      "name": "Hindalco",
-      "score": 0.0402,
+      "name": "ONGC",
+      "score": 0.0263,
       "pctl": 86
      },
      {
-      "name": "Bajaj Finserv",
-      "score": 0.0396,
+      "name": "Bajaj Auto",
+      "score": 0.0249,
       "pctl": 83
      },
      {
-      "name": "Axis Bank",
-      "score": 0.034,
+      "name": "Bajaj Finserv",
+      "score": 0.0121,
       "pctl": 81
      },
      {
-      "name": "Bajaj Auto",
-      "score": 0.0302,
+      "name": "NTPC",
+      "score": 0.0071,
       "pctl": 79
      }
     ],
     "bottom": [
      {
-      "name": "Sun Pharma",
-      "score": -0.0539,
+      "name": "Divis Labs",
+      "score": -0.0494,
       "pctl": 10
      },
      {
-      "name": "TCS",
-      "score": -0.0767,
+      "name": "Kotak Bank",
+      "score": -0.0504,
       "pctl": 7
      },
      {
-      "name": "Persistent",
-      "score": -0.0911,
+      "name": "TCS",
+      "score": -0.0581,
       "pctl": 5
      },
      {
-      "name": "Wipro",
-      "score": -0.0971,
+      "name": "Persistent",
+      "score": -0.0866,
       "pctl": 2
      },
      {
       "name": "Tech Mahindra",
-      "score": -0.1104,
+      "score": -0.1006,
       "pctl": 0
      }
     ],
     "features": "price + externalities (beta, Brent/INR sensitivity, Brent/INR/US10Y/DXY/VIX/India-VIX state)"
    },
    "90": {
-    "ic": 0.0602,
-    "ic_se": 0.0665,
-    "t": 0.9,
+    "ic": 0.0609,
+    "ic_se": 0.0666,
+    "t": 0.91,
     "bars": 629,
     "n_eff": 7.0,
     "hit": 51.9,
@@ -844,7 +844,7 @@
     "buckets": {
      "top_mean": 10.19,
      "top_hit": 75.7,
-     "bot_mean": -1.84,
+     "bot_mean": -1.83,
      "spread": 12.02,
      "disp": 14.4
     },
@@ -852,7 +852,7 @@
     "tried": {
      "GradientBoosting": 0.14,
      "HistGradientBoosting": 0.1,
-     "RandomForest": 0.9,
+     "RandomForest": 0.91,
      "Ridge": -0.05
     },
     "top": [
@@ -964,7 +964,7 @@
       -1
      ]
     ],
-    "spot": 3652.6,
+    "spot": 3654.6,
     "d20_pct": -6.3,
     "sigma_d": 2.22,
     "stop_pct": 5.6,
@@ -980,11 +980,11 @@
     "score": -4,
     "drivers": [
      [
-      "20d trend -12.0%",
+      "20d trend -11.9%",
       -2
      ],
      [
-      "60d trend -35.5%",
+      "60d trend -35.4%",
       -1
      ],
      [
@@ -1004,8 +1004,8 @@
       -1
      ]
     ],
-    "spot": 43.2,
-    "d20_pct": -12.0,
+    "spot": 43.27,
+    "d20_pct": -11.9,
     "sigma_d": 3.9,
     "stop_pct": 9.8,
     "tgt_pct": 24.5,
@@ -1016,8 +1016,8 @@
     "edge": "unproven"
    },
    "ratio": {
-    "v": 84.6,
-    "z120": 2.42
+    "v": 84.5,
+    "z120": 2.41
    }
   },
   "wide": {
@@ -1025,17 +1025,17 @@
    "data_source": "real (243 names, 700d)",
    "horizons": {
     "5": {
-     "ic": 0.0285,
-     "t": 2.06,
+     "ic": 0.03,
+     "t": 2.21,
      "skill": "none",
-     "hit": 51.0,
+     "hit": 51.1,
      "model": "HistGradientBoosting",
      "n": 113451,
      "bars": 367,
      "top": [
       {
        "name": "CUPID",
-       "score": 0.0733,
+       "score": 0.0696,
        "pctl": 100,
        "fno": false,
        "r1": 4.96,
@@ -1045,20 +1045,9 @@
        "asof": "2026-11-27"
       },
       {
-       "name": "DRREDDY",
-       "score": 0.0448,
-       "pctl": 100,
-       "fno": true,
-       "r1": -0.74,
-       "r5": -1.37,
-       "event": false,
-       "why": null,
-       "asof": "2026-11-27"
-      },
-      {
        "name": "ANANDRATHI",
-       "score": 0.043,
-       "pctl": 99,
+       "score": 0.0509,
+       "pctl": 100,
        "fno": true,
        "r1": 0.09,
        "r5": 1.8,
@@ -1067,8 +1056,19 @@
        "asof": "2026-11-27"
       },
       {
+       "name": "DRREDDY",
+       "score": 0.0446,
+       "pctl": 99,
+       "fno": true,
+       "r1": -0.74,
+       "r5": -1.37,
+       "event": false,
+       "why": null,
+       "asof": "2026-11-27"
+      },
+      {
        "name": "ICICIBANK",
-       "score": 0.0397,
+       "score": 0.0405,
        "pctl": 99,
        "fno": true,
        "r1": -1.09,
@@ -1078,19 +1078,19 @@
        "asof": "2026-11-27"
       },
       {
-       "name": "AXISBANK",
-       "score": 0.0337,
+       "name": "KOTAKBANK",
+       "score": 0.0359,
        "pctl": 98,
        "fno": true,
-       "r1": -1.98,
-       "r5": -0.05,
+       "r1": -1.95,
+       "r5": -0.6,
        "event": false,
        "why": null,
        "asof": "2026-11-27"
       },
       {
        "name": "ULTRACEMCO",
-       "score": 0.0334,
+       "score": 0.0347,
        "pctl": 98,
        "fno": true,
        "r1": -1.25,
@@ -1101,7 +1101,7 @@
       },
       {
        "name": "PHOENIXLTD",
-       "score": 0.0328,
+       "score": 0.0344,
        "pctl": 98,
        "fno": true,
        "r1": -2.68,
@@ -1111,34 +1111,34 @@
        "asof": "2026-11-27"
       },
       {
-       "name": "KOTAKBANK",
-       "score": 0.0323,
+       "name": "AXISBANK",
+       "score": 0.0341,
        "pctl": 97,
        "fno": true,
-       "r1": -1.95,
-       "r5": -0.6,
-       "event": false,
-       "why": null,
-       "asof": "2026-11-27"
-      },
-      {
-       "name": "CIPLA",
-       "score": 0.0259,
-       "pctl": 97,
-       "fno": true,
-       "r1": -0.7,
-       "r5": 1.51,
+       "r1": -1.98,
+       "r5": -0.05,
        "event": false,
        "why": null,
        "asof": "2026-11-27"
       },
       {
        "name": "LENSKART",
-       "score": 0.0238,
-       "pctl": 96,
+       "score": 0.0282,
+       "pctl": 97,
        "fno": false,
        "r1": 0.22,
        "r5": -3.14,
+       "event": false,
+       "why": null,
+       "asof": "2026-11-27"
+      },
+      {
+       "name": "CIPLA",
+       "score": 0.026,
+       "pctl": 96,
+       "fno": true,
+       "r1": -0.7,
+       "r5": 1.51,
        "event": false,
        "why": null,
        "asof": "2026-11-27"
@@ -1147,7 +1147,7 @@
      "bottom": [
       {
        "name": "SWIGGY",
-       "score": -0.1093,
+       "score": -0.1086,
        "pctl": 2,
        "fno": true,
        "r1": -1.6,
@@ -1158,7 +1158,7 @@
       },
       {
        "name": "COCHINSHIP",
-       "score": -0.111,
+       "score": -0.1121,
        "pctl": 1,
        "fno": true,
        "r1": 2.09,
@@ -1169,7 +1169,7 @@
       },
       {
        "name": "KEC",
-       "score": -0.126,
+       "score": -0.1255,
        "pctl": 1,
        "fno": false,
        "r1": -1.68,
@@ -1180,7 +1180,7 @@
       },
       {
        "name": "POLICYBZR",
-       "score": -0.1473,
+       "score": -0.1574,
        "pctl": 0,
        "fno": true,
        "r1": 1.41,
@@ -1191,7 +1191,7 @@
       },
       {
        "name": "INOXWIND",
-       "score": -0.1486,
+       "score": -0.159,
        "pctl": 0,
        "fno": true,
        "r1": 0.66,
@@ -1214,7 +1214,7 @@
      "top": [
       {
        "name": "CUPID",
-       "score": 0.1212,
+       "score": 0.1115,
        "pctl": 100,
        "fno": false,
        "r1": 4.96,
@@ -1225,7 +1225,7 @@
       },
       {
        "name": "ACUTAAS",
-       "score": 0.0614,
+       "score": 0.0576,
        "pctl": 100,
        "fno": true,
        "r1": -0.12,
@@ -1235,8 +1235,19 @@
        "asof": "2026-11-27"
       },
       {
+       "name": "PIIND",
+       "score": 0.0541,
+       "pctl": 99,
+       "fno": true,
+       "r1": 0.93,
+       "r5": -1.47,
+       "event": false,
+       "why": null,
+       "asof": "2026-11-27"
+      },
+      {
        "name": "ANANDRATHI",
-       "score": 0.0544,
+       "score": 0.0527,
        "pctl": 99,
        "fno": true,
        "r1": 0.09,
@@ -1247,31 +1258,20 @@
       },
       {
        "name": "BEML",
-       "score": 0.0525,
-       "pctl": 99,
+       "score": 0.052,
+       "pctl": 98,
        "fno": false,
        "r1": 14.99,
        "r5": 15.3,
        "event": true,
        "why": "+15% in a day \u2014 a repricing, not a setup; the ranker only sees price",
        "asof": "2026-11-27"
-      },
-      {
-       "name": "NAVINFLUOR",
-       "score": 0.0521,
-       "pctl": 98,
-       "fno": true,
-       "r1": 1.82,
-       "r5": 2.48,
-       "event": false,
-       "why": null,
-       "asof": "2026-11-27"
       }
      ],
      "bottom": [
       {
        "name": "KPITTECH",
-       "score": -0.107,
+       "score": -0.1059,
        "pctl": 2,
        "fno": true,
        "r1": -0.42,
@@ -1282,7 +1282,7 @@
       },
       {
        "name": "RVNL",
-       "score": -0.1084,
+       "score": -0.1075,
        "pctl": 1,
        "fno": true,
        "r1": 1.9,
@@ -1293,7 +1293,7 @@
       },
       {
        "name": "VEDL",
-       "score": -0.1319,
+       "score": -0.1435,
        "pctl": 1,
        "fno": true,
        "r1": 3.07,
@@ -1304,7 +1304,7 @@
       },
       {
        "name": "HMAAGRO",
-       "score": -0.134,
+       "score": -0.1469,
        "pctl": 0,
        "fno": false,
        "r1": -9.99,
@@ -1315,7 +1315,7 @@
       },
       {
        "name": "POLICYBZR",
-       "score": -0.1447,
+       "score": -0.148,
        "pctl": 0,
        "fno": true,
        "r1": 1.41,
@@ -1456,7 +1456,7 @@
    "continuation": {
     "gainers": {
      "n_train": 4741,
-     "n_test": 2032,
+     "n_test": 2033,
      "n_dates": 197,
      "n_eff": 65.7,
      "call": "FOLLOW",
@@ -1660,7 +1660,7 @@
      "asof": "2026-11-27"
     },
     "Coal India": {
-     "p": 0.243,
+     "p": 0.242,
      "ext20": -1.19,
      "r10": -3.9,
      "rsi": 44.6,
@@ -1704,7 +1704,7 @@
      "asof": "2026-11-27"
     },
     "Grasim": {
-     "p": 0.243,
+     "p": 0.242,
      "ext20": 0.64,
      "r10": 0.3,
      "rsi": 40.1,
@@ -2144,7 +2144,7 @@
      "asof": "2026-11-27"
     },
     "AMBER": {
-     "p": 0.304,
+     "p": 0.303,
      "ext20": 4.95,
      "r10": 8.64,
      "rsi": 53.9,
@@ -2199,7 +2199,7 @@
      "asof": "2026-11-27"
     },
     "APLAPOLLO": {
-     "p": 0.248,
+     "p": 0.249,
      "ext20": -26.58,
      "r10": -38.83,
      "rsi": 11.6,
@@ -2562,7 +2562,7 @@
      "asof": "2026-11-27"
     },
     "COALINDIA": {
-     "p": 0.243,
+     "p": 0.242,
      "ext20": -1.19,
      "r10": -3.9,
      "rsi": 44.6,
@@ -2573,7 +2573,7 @@
      "asof": "2026-11-27"
     },
     "COCHINSHIP": {
-     "p": 0.328,
+     "p": 0.327,
      "ext20": -3.22,
      "r10": -5.78,
      "rsi": 34.3,
@@ -2661,7 +2661,7 @@
      "asof": "2026-11-27"
     },
     "CUPID": {
-     "p": 0.241,
+     "p": 0.24,
      "ext20": 9.54,
      "r10": 1.21,
      "rsi": 71.6,
@@ -2925,7 +2925,7 @@
      "asof": "2026-11-27"
     },
     "GRASIM": {
-     "p": 0.243,
+     "p": 0.242,
      "ext20": 0.64,
      "r10": 0.3,
      "rsi": 40.1,
@@ -3079,7 +3079,7 @@
      "asof": "2026-11-27"
     },
     "HMAAGRO": {
-     "p": 0.494,
+     "p": 0.493,
      "ext20": 37.13,
      "r10": 42.19,
      "rsi": 76.6,
@@ -3255,7 +3255,7 @@
      "asof": "2026-11-27"
     },
     "IOC": {
-     "p": 0.302,
+     "p": 0.301,
      "ext20": 0.66,
      "r10": -1.35,
      "rsi": 49.5,
@@ -3354,7 +3354,7 @@
      "asof": "2026-11-27"
     },
     "KALYANKJIL": {
-     "p": 0.254,
+     "p": 0.253,
      "ext20": 7.08,
      "r10": -7.5,
      "rsi": 65.5,
@@ -3717,7 +3717,7 @@
      "asof": "2026-11-27"
     },
     "NAM-INDIA": {
-     "p": 0.249,
+     "p": 0.248,
      "ext20": 0.87,
      "r10": -6.56,
      "rsi": 43.9,
@@ -4256,7 +4256,7 @@
      "asof": "2026-11-27"
     },
     "SONACOMS": {
-     "p": 0.225,
+     "p": 0.224,
      "ext20": -2.25,
      "r10": -5.21,
      "rsi": 34.4,
@@ -4570,8 +4570,8 @@
      "rsi": 32.2,
      "last": 245.31,
      "sma20": 249.05,
-     "trig_px": 304.18,
-     "trig_pct": 24.0,
+     "trig_px": 305.41,
+     "trig_pct": 24.5,
      "asof": "2026-11-27"
     },
     "VMM": {
@@ -4679,23 +4679,23 @@
    "n_names": 243,
    "train_to": "2026-02-11",
    "oos": {
-    "auc": 0.614,
+    "auc": 0.616,
     "base_mover_pct": 15.0,
-    "top_decile_mover_pct": 24.4,
-    "top_decile_abs_z": 1.07,
+    "top_decile_mover_pct": 24.8,
+    "top_decile_abs_z": 1.08,
     "all_abs_z": 0.82,
-    "dir_hit_pct": 53.0,
-    "dir_hit_top_pct": 52.0,
-    "dir_hit_confident_pct": 53.7,
-    "brier": 0.2672,
-    "ic": 0.07
+    "dir_hit_pct": 53.1,
+    "dir_hit_top_pct": 51.8,
+    "dir_hit_confident_pct": 53.6,
+    "brier": 0.2671,
+    "ic": 0.071
    },
    "skill": "MOVERS: real \u00b7 DIRECTION: real",
    "top": [
     {
      "sym": "LIQUIDBEES",
      "name": "LIQUIDBEES",
-     "p_move": 0.183,
+     "p_move": 0.18,
      "p_up": 0.626,
      "exp_z": 0.2,
      "sig5": 0.0,
@@ -5064,7 +5064,7 @@
   },
   "validation": {
    "version": "v127",
-   "generated": "Tue Dec 01, 2026 03:31 IST",
+   "generated": "Tue Dec 01, 2026 04:44 IST",
    "asof": "2026-12-01",
    "horizon_days": 20,
    "data_source": "real",
@@ -5081,7 +5081,7 @@
       "date": "2022-08-17",
       "top": -0.041114,
       "bottom": 0.032577,
-      "spread": -0.073691
+      "spread": -0.073692
      },
      {
       "date": "2022-08-18",
@@ -5122,8 +5122,8 @@
      {
       "date": "2022-08-26",
       "top": -0.068501,
-      "bottom": -0.030753,
-      "spread": -0.037748
+      "bottom": -0.030754,
+      "spread": -0.037747
      },
      {
       "date": "2022-08-29",
@@ -5223,7 +5223,7 @@
      },
      {
       "date": "2022-09-21",
-      "top": -0.003767,
+      "top": -0.003768,
       "bottom": -0.004419,
       "spread": 0.000652
      },
@@ -5236,7 +5236,7 @@
      {
       "date": "2022-09-23",
       "top": 0.069876,
-      "bottom": 0.038288,
+      "bottom": 0.038287,
       "spread": 0.031588
      },
      {
@@ -5367,7 +5367,7 @@
      },
      {
       "date": "2022-10-27",
-      "top": 0.06809,
+      "top": 0.068091,
       "bottom": 0.002321,
       "spread": 0.065769
      },
@@ -5404,7 +5404,7 @@
      {
       "date": "2022-11-04",
       "top": 0.065432,
-      "bottom": 0.033845,
+      "bottom": 0.033844,
       "spread": 0.031588
      },
      {
@@ -5463,7 +5463,7 @@
      },
      {
       "date": "2022-11-21",
-      "top": 0.028726,
+      "top": 0.028727,
       "bottom": 0.020402,
       "spread": 0.008324
      },
@@ -5507,7 +5507,7 @@
       "date": "2022-11-30",
       "top": -0.022886,
       "bottom": -0.02056,
-      "spread": -0.002326
+      "spread": -0.002327
      },
      {
       "date": "2022-12-01",
@@ -5519,7 +5519,7 @@
       "date": "2022-12-02",
       "top": -0.013003,
       "bottom": -0.007467,
-      "spread": -0.005536
+      "spread": -0.005535
      },
      {
       "date": "2022-12-05",
@@ -5607,9 +5607,9 @@
      },
      {
       "date": "2022-12-23",
-      "top": 0.038421,
+      "top": 0.038422,
       "bottom": 0.015054,
-      "spread": 0.023367
+      "spread": 0.023368
      },
      {
       "date": "2022-12-26",
@@ -5632,7 +5632,7 @@
      {
       "date": "2022-12-29",
       "top": -0.021604,
-      "bottom": 0.022987,
+      "bottom": 0.022988,
       "spread": -0.044592
      },
      {
@@ -5662,7 +5662,7 @@
      {
       "date": "2023-01-05",
       "top": -0.024865,
-      "bottom": -0.011218,
+      "bottom": -0.011219,
       "spread": -0.013647
      },
      {
@@ -5723,7 +5723,7 @@
       "date": "2023-01-19",
       "top": -0.034587,
       "bottom": 0.026469,
-      "spread": -0.061057
+      "spread": -0.061056
      },
      {
       "date": "2023-01-20",
@@ -5747,7 +5747,7 @@
       "date": "2023-01-25",
       "top": -0.063024,
       "bottom": 0.030169,
-      "spread": -0.093192
+      "spread": -0.093193
      },
      {
       "date": "2023-01-27",
@@ -5789,7 +5789,7 @@
       "date": "2023-02-06",
       "top": -0.012618,
       "bottom": 0.015562,
-      "spread": -0.028181
+      "spread": -0.02818
      },
      {
       "date": "2023-02-07",
@@ -5801,13 +5801,13 @@
       "date": "2023-02-08",
       "top": -0.030179,
       "bottom": -0.014859,
-      "spread": -0.015319
+      "spread": -0.01532
      },
      {
       "date": "2023-02-09",
       "top": -0.046618,
       "bottom": 0.011744,
-      "spread": -0.058363
+      "spread": -0.058362
      },
      {
       "date": "2023-02-10",
@@ -5847,7 +5847,7 @@
      },
      {
       "date": "2023-02-20",
-      "top": -0.038528,
+      "top": -0.038529,
       "bottom": -0.016603,
       "spread": -0.021926
      },
@@ -5867,7 +5867,7 @@
       "date": "2023-02-23",
       "top": -0.047634,
       "bottom": -0.019129,
-      "spread": -0.028505
+      "spread": -0.028506
      },
      {
       "date": "2023-02-24",
@@ -5890,7 +5890,7 @@
      {
       "date": "2023-03-01",
       "top": -0.007133,
-      "bottom": -0.021286,
+      "bottom": -0.021287,
       "spread": 0.014153
      },
      {
@@ -5973,7 +5973,7 @@
      },
      {
       "date": "2023-03-22",
-      "top": 0.040305,
+      "top": 0.040304,
       "bottom": 0.030078,
       "spread": 0.010227
      },
@@ -6028,7 +6028,7 @@
      {
       "date": "2023-04-06",
       "top": 0.074094,
-      "bottom": 0.047933,
+      "bottom": 0.047934,
       "spread": 0.026161
      },
      {
@@ -6064,7 +6064,7 @@
      {
       "date": "2023-04-18",
       "top": 0.052019,
-      "bottom": 0.048079,
+      "bottom": 0.04808,
       "spread": 0.00394
      },
      {
@@ -6089,7 +6089,7 @@
       "date": "2023-04-24",
       "top": 0.080693,
       "bottom": 0.026953,
-      "spread": 0.05374
+      "spread": 0.053739
      },
      {
       "date": "2023-04-25",
@@ -6118,8 +6118,8 @@
      {
       "date": "2023-05-02",
       "top": 0.049742,
-      "bottom": -0.015921,
-      "spread": 0.065663
+      "bottom": -0.015922,
+      "spread": 0.065664
      },
      {
       "date": "2023-05-03",
@@ -6183,7 +6183,7 @@
      },
      {
       "date": "2023-05-17",
-      "top": 0.040212,
+      "top": 0.040213,
       "bottom": 0.039675,
       "spread": 0.000538
      },
@@ -6195,13 +6195,13 @@
      },
      {
       "date": "2023-05-19",
-      "top": 0.034273,
+      "top": 0.053787,
       "bottom": 0.028406,
-      "spread": 0.005867
+      "spread": 0.02538
      },
      {
       "date": "2023-05-22",
-      "top": 0.061957,
+      "top": 0.061956,
       "bottom": 0.02216,
       "spread": 0.039796
      },
@@ -6291,7 +6291,7 @@
      },
      {
       "date": "2023-07-11",
-      "top": 0.033772,
+      "top": 0.033771,
       "bottom": 0.002288,
       "spread": 0.031484
      },
@@ -6429,7 +6429,7 @@
      },
      {
       "date": "2023-08-11",
-      "top": 0.036074,
+      "top": 0.036073,
       "bottom": 0.041839,
       "spread": -0.005765
      },
@@ -6454,7 +6454,7 @@
      {
       "date": "2023-08-18",
       "top": 0.058048,
-      "bottom": 0.035452,
+      "bottom": 0.035453,
       "spread": 0.022596
      },
      {
@@ -6478,14 +6478,14 @@
      {
       "date": "2023-08-24",
       "top": 0.036168,
-      "bottom": 0.039435,
+      "bottom": 0.039436,
       "spread": -0.003267
      },
      {
       "date": "2023-08-25",
-      "top": 0.023521,
+      "top": 0.023522,
       "bottom": 0.045984,
-      "spread": -0.022463
+      "spread": -0.022462
      },
      {
       "date": "2023-08-28",
@@ -6581,7 +6581,7 @@
       "date": "2023-09-18",
       "top": -0.012311,
       "bottom": -0.035334,
-      "spread": 0.023023
+      "spread": 0.023024
      },
      {
       "date": "2023-09-20",
@@ -6593,13 +6593,13 @@
       "date": "2023-09-21",
       "top": -0.018934,
       "bottom": -0.009434,
-      "spread": -0.009501
+      "spread": -0.0095
      },
      {
       "date": "2023-09-22",
       "top": -0.018589,
       "bottom": -0.038072,
-      "spread": 0.019484
+      "spread": 0.019483
      },
      {
       "date": "2023-09-25",
@@ -6617,7 +6617,7 @@
       "date": "2023-09-27",
       "top": -0.05458,
       "bottom": 0.000111,
-      "spread": -0.054691
+      "spread": -0.05469
      },
      {
       "date": "2023-09-28",
@@ -6639,9 +6639,9 @@
      },
      {
       "date": "2023-10-04",
-      "top": -0.012556,
+      "top": -0.012557,
       "bottom": 0.006269,
-      "spread": -0.018825
+      "spread": -0.018826
      },
      {
       "date": "2023-10-05",
@@ -6652,14 +6652,14 @@
      {
       "date": "2023-10-06",
       "top": 0.000972,
-      "bottom": -0.014171,
+      "bottom": -0.01417,
       "spread": 0.015143
      },
      {
       "date": "2023-10-09",
-      "top": 0.002442,
+      "top": 0.002443,
       "bottom": -0.005589,
-      "spread": 0.008031
+      "spread": 0.008032
      },
      {
       "date": "2023-10-10",
@@ -6669,7 +6669,7 @@
      },
      {
       "date": "2023-10-11",
-      "top": -0.029967,
+      "top": -0.029968,
       "bottom": -0.031092,
       "spread": 0.001125
      },
@@ -6701,7 +6701,7 @@
       "date": "2023-10-18",
       "top": 0.045722,
       "bottom": 0.029687,
-      "spread": 0.016035
+      "spread": 0.016036
      },
      {
       "date": "2023-10-19",
@@ -6719,7 +6719,7 @@
       "date": "2023-10-23",
       "top": 0.071289,
       "bottom": 0.007131,
-      "spread": 0.064157
+      "spread": 0.064158
      },
      {
       "date": "2023-10-25",
@@ -6747,7 +6747,7 @@
      },
      {
       "date": "2023-10-31",
-      "top": 0.107655,
+      "top": 0.107656,
       "bottom": 0.076665,
       "spread": 0.030991
      },
@@ -6761,17 +6761,17 @@
       "date": "2023-11-02",
       "top": 0.153338,
       "bottom": 0.057526,
-      "spread": 0.095811
+      "spread": 0.095812
      },
      {
       "date": "2023-11-03",
       "top": 0.164252,
       "bottom": 0.07274,
-      "spread": 0.091512
+      "spread": 0.091513
      },
      {
       "date": "2023-11-06",
-      "top": 0.10687,
+      "top": 0.106871,
       "bottom": 0.058044,
       "spread": 0.048826
      },
@@ -6807,7 +6807,7 @@
      },
      {
       "date": "2023-11-15",
-      "top": 0.113961,
+      "top": 0.11396,
       "bottom": 0.10484,
       "spread": 0.00912
      },
@@ -6819,7 +6819,7 @@
      },
      {
       "date": "2023-11-17",
-      "top": 0.090894,
+      "top": 0.090893,
       "bottom": 0.107244,
       "spread": -0.016351
      },
@@ -6879,7 +6879,7 @@
      },
      {
       "date": "2023-12-04",
-      "top": 0.03007,
+      "top": 0.030071,
       "bottom": 0.03574,
       "spread": -0.005669
      },
@@ -6915,7 +6915,7 @@
      },
      {
       "date": "2023-12-12",
-      "top": 0.040413,
+      "top": 0.040414,
       "bottom": 0.02639,
       "spread": 0.014023
      },
@@ -6970,7 +6970,7 @@
      {
       "date": "2023-12-26",
       "top": -0.042091,
-      "bottom": 0.02638,
+      "bottom": 0.026381,
       "spread": -0.068472
      },
      {
@@ -6982,7 +6982,7 @@
      {
       "date": "2023-12-28",
       "top": 0.001313,
-      "bottom": 0.101293,
+      "bottom": 0.101292,
       "spread": -0.09998
      },
      {
@@ -6999,7 +6999,7 @@
      },
      {
       "date": "2024-01-02",
-      "top": -0.036293,
+      "top": -0.036292,
       "bottom": 0.059086,
       "spread": -0.095378
      },
@@ -7102,7 +7102,7 @@
      {
       "date": "2024-01-29",
       "top": 0.009165,
-      "bottom": 0.081745,
+      "bottom": 0.081746,
       "spread": -0.07258
      },
      {
@@ -7151,7 +7151,7 @@
       "date": "2024-02-08",
       "top": 0.031831,
       "bottom": 0.077049,
-      "spread": -0.045217
+      "spread": -0.045218
      },
      {
       "date": "2024-02-09",
@@ -7205,7 +7205,7 @@
       "date": "2024-02-21",
       "top": 0.003552,
       "bottom": 0.023515,
-      "spread": -0.019964
+      "spread": -0.019963
      },
      {
       "date": "2024-02-22",
@@ -7239,7 +7239,7 @@
      },
      {
       "date": "2024-02-29",
-      "top": 0.028312,
+      "top": 0.028313,
       "bottom": 0.06917,
       "spread": -0.040858
      },
@@ -7247,7 +7247,7 @@
       "date": "2024-03-01",
       "top": 0.039122,
       "bottom": 0.044452,
-      "spread": -0.00533
+      "spread": -0.005331
      },
      {
       "date": "2024-03-04",
@@ -7258,7 +7258,7 @@
      {
       "date": "2024-03-05",
       "top": 0.003401,
-      "bottom": 0.001454,
+      "bottom": 0.001455,
       "spread": 0.001947
      },
      {
@@ -7299,7 +7299,7 @@
      },
      {
       "date": "2024-03-15",
-      "top": 0.008304,
+      "top": 0.008303,
       "bottom": 0.003091,
       "spread": 0.005212
      },
@@ -7325,7 +7325,7 @@
       "date": "2024-03-21",
       "top": -0.019761,
       "bottom": 0.019467,
-      "spread": -0.039228
+      "spread": -0.039227
      },
      {
       "date": "2024-03-22",
@@ -7383,7 +7383,7 @@
      },
      {
       "date": "2024-05-09",
-      "top": 0.088512,
+      "top": 0.088513,
       "bottom": 0.061181,
       "spread": 0.027331
      },
@@ -7401,15 +7401,15 @@
      },
      {
       "date": "2024-05-14",
-      "top": 0.055608,
+      "top": 0.055607,
       "bottom": 0.031331,
       "spread": 0.024276
      },
      {
       "date": "2024-05-15",
       "top": 0.068569,
-      "bottom": 0.034206,
-      "spread": 0.034363
+      "bottom": 0.034207,
+      "spread": 0.034362
      },
      {
       "date": "2024-05-16",
@@ -7426,7 +7426,7 @@
      {
       "date": "2024-05-21",
       "top": 0.012553,
-      "bottom": -0.000881,
+      "bottom": -0.000882,
       "spread": 0.013435
      },
      {
@@ -7636,7 +7636,7 @@
      {
       "date": "2024-07-10",
       "top": -0.007064,
-      "bottom": 0.012895,
+      "bottom": 0.012896,
       "spread": -0.019959
      },
      {
@@ -7672,7 +7672,7 @@
      {
       "date": "2024-07-19",
       "top": 0.028527,
-      "bottom": -0.005013,
+      "bottom": -0.005012,
       "spread": 0.03354
      },
      {
@@ -7702,7 +7702,7 @@
      {
       "date": "2024-07-26",
       "top": 0.040267,
-      "bottom": 0.03183,
+      "bottom": 0.031829,
       "spread": 0.008437
      },
      {
@@ -7721,11 +7721,11 @@
       "date": "2024-07-31",
       "top": -0.003031,
       "bottom": -0.012886,
-      "spread": 0.009854
+      "spread": 0.009855
      },
      {
       "date": "2024-08-01",
-      "top": 0.027065,
+      "top": 0.027066,
       "bottom": -0.010474,
       "spread": 0.037539
      },
@@ -7919,7 +7919,7 @@
       "date": "2024-09-17",
       "top": -0.002936,
       "bottom": -0.009487,
-      "spread": 0.006551
+      "spread": 0.00655
      },
      {
       "date": "2024-09-18",
@@ -7983,7 +7983,7 @@
      },
      {
       "date": "2024-10-03",
-      "top": -0.078024,
+      "top": -0.078023,
       "bottom": -0.012458,
       "spread": -0.065565
      },
@@ -7997,7 +7997,7 @@
       "date": "2024-10-07",
       "top": -0.039821,
       "bottom": -0.075235,
-      "spread": 0.035414
+      "spread": 0.035413
      },
      {
       "date": "2024-10-08",
@@ -8051,7 +8051,7 @@
       "date": "2024-10-18",
       "top": -0.095895,
       "bottom": -0.119721,
-      "spread": 0.023826
+      "spread": 0.023827
      },
      {
       "date": "2024-10-21",
@@ -8183,11 +8183,11 @@
       "date": "2024-11-21",
       "top": 0.001983,
       "bottom": 0.048656,
-      "spread": -0.046672
+      "spread": -0.046673
      },
      {
       "date": "2024-11-22",
-      "top": -0.02873,
+      "top": -0.028729,
       "bottom": 0.005452,
       "spread": -0.034182
      },
@@ -8337,13 +8337,13 @@
      },
      {
       "date": "2024-12-30",
-      "top": 0.005354,
+      "top": 0.005353,
       "bottom": -0.064106,
       "spread": 0.06946
      },
      {
       "date": "2024-12-31",
-      "top": -0.020028,
+      "top": -0.020027,
       "bottom": -0.046613,
       "spread": 0.026586
      },
@@ -8393,7 +8393,7 @@
       "date": "2025-01-10",
       "top": 0.014707,
       "bottom": 0.021397,
-      "spread": -0.006691
+      "spread": -0.00669
      },
      {
       "date": "2025-01-13",
@@ -8446,7 +8446,7 @@
      {
       "date": "2025-01-23",
       "top": 0.002154,
-      "bottom": -0.026958,
+      "bottom": -0.026959,
       "spread": 0.029113
      },
      {
@@ -8458,7 +8458,7 @@
      {
       "date": "2025-01-27",
       "top": 0.003596,
-      "bottom": 0.003353,
+      "bottom": 0.003352,
       "spread": 0.000243
      },
      {
@@ -8495,7 +8495,7 @@
       "date": "2025-02-03",
       "top": -0.120757,
       "bottom": -0.039031,
-      "spread": -0.081726
+      "spread": -0.081725
      },
      {
       "date": "2025-02-04",
@@ -8517,7 +8517,7 @@
      },
      {
       "date": "2025-03-10",
-      "top": 0.0234,
+      "top": 0.023401,
       "bottom": -0.067802,
       "spread": 0.091202
      },
@@ -8591,7 +8591,7 @@
       "date": "2025-03-27",
       "top": 0.071501,
       "bottom": 0.009616,
-      "spread": 0.061884
+      "spread": 0.061885
      },
      {
       "date": "2025-03-28",
@@ -8615,7 +8615,7 @@
       "date": "2025-04-03",
       "top": 0.070472,
       "bottom": 0.085616,
-      "spread": -0.015144
+      "spread": -0.015143
      },
      {
       "date": "2025-04-04",
@@ -8639,7 +8639,7 @@
       "date": "2025-04-09",
       "top": 0.133421,
       "bottom": 0.088364,
-      "spread": 0.045058
+      "spread": 0.045057
      },
      {
       "date": "2025-04-11",
@@ -8697,7 +8697,7 @@
      },
      {
       "date": "2025-04-28",
-      "top": 0.021599,
+      "top": 0.0216,
       "bottom": 0.026351,
       "spread": -0.004752
      },
@@ -8831,7 +8831,7 @@
       "date": "2025-05-29",
       "top": 0.019344,
       "bottom": 0.039064,
-      "spread": -0.019721
+      "spread": -0.01972
      },
      {
       "date": "2025-05-30",
@@ -9083,7 +9083,7 @@
       "date": "2025-07-28",
       "top": 0.015928,
       "bottom": 0.004316,
-      "spread": 0.011613
+      "spread": 0.011612
      },
      {
       "date": "2025-07-29",
@@ -9129,14 +9129,14 @@
      },
      {
       "date": "2025-08-07",
-      "top": 0.009141,
+      "top": 0.00914,
       "bottom": 0.086179,
       "spread": -0.077038
      },
      {
       "date": "2025-08-08",
       "top": 0.028199,
-      "bottom": 0.045782,
+      "bottom": 0.045783,
       "spread": -0.017584
      },
      {
@@ -9155,7 +9155,7 @@
       "date": "2025-08-13",
       "top": 0.015095,
       "bottom": 0.043231,
-      "spread": -0.028135
+      "spread": -0.028136
      },
      {
       "date": "2025-08-14",
@@ -9262,7 +9262,7 @@
      {
       "date": "2025-09-10",
       "top": 0.009888,
-      "bottom": 0.002318,
+      "bottom": 0.002319,
       "spread": 0.00757
      },
      {
@@ -9483,7 +9483,7 @@
      },
      {
       "date": "2025-11-04",
-      "top": 0.065449,
+      "top": 0.06545,
       "bottom": -0.002657,
       "spread": 0.068106
      },
@@ -9551,7 +9551,7 @@
       "date": "2025-11-20",
       "top": 0.023253,
       "bottom": -0.018203,
-      "spread": 0.041457
+      "spread": 0.041456
      },
      {
       "date": "2025-11-21",
@@ -9640,7 +9640,7 @@
      {
       "date": "2025-12-11",
       "top": 0.009212,
-      "bottom": -0.054164,
+      "bottom": -0.054165,
       "spread": 0.063377
      },
      {
@@ -9713,7 +9713,7 @@
       "date": "2026-01-28",
       "top": -0.021098,
       "bottom": -0.017266,
-      "spread": -0.003833
+      "spread": -0.003832
      },
      {
       "date": "2026-01-29",
@@ -9981,7 +9981,7 @@
      },
      {
       "date": "2026-04-07",
-      "top": -0.039233,
+      "top": -0.039234,
       "bottom": 0.054814,
       "spread": -0.094048
      },
@@ -10271,7 +10271,7 @@
       "date": "2026-06-17",
       "top": -0.004384,
       "bottom": -0.012656,
-      "spread": 0.008272
+      "spread": 0.008273
      },
      {
       "date": "2026-06-18",
@@ -10993,7 +10993,7 @@
      },
      {
       "date": "2026-07-08",
-      "equity": 0.87911
+      "equity": 0.8791
      },
      {
       "date": "2026-08-05",
@@ -11214,8 +11214,8 @@
       "n": 538,
       "n_bars": 538,
       "n_periods": 26.9,
-      "spread_gross_pct": 0.77,
-      "spread_net_pct": 0.11,
+      "spread_gross_pct": 0.78,
+      "spread_net_pct": 0.12,
       "hit_pct": 58.4,
       "t": 0.96
      },
@@ -11276,17 +11276,17 @@
      {
       "decile": 5,
       "label": "40-50%",
-      "hit_pct": 46.8,
-      "hit_xs_pct": 46.8,
+      "hit_pct": 46.9,
+      "hit_xs_pct": 46.9,
       "abs_up_pct": 61.7,
       "n": 957
      },
      {
       "decile": 6,
       "label": "50-60%",
-      "hit_pct": 51.2,
-      "hit_xs_pct": 51.2,
-      "abs_up_pct": 63.6,
+      "hit_pct": 51.1,
+      "hit_xs_pct": 51.1,
+      "abs_up_pct": 63.5,
       "n": 957
      },
      {
@@ -11316,8 +11316,8 @@
      {
       "decile": 10,
       "label": "top 10%",
-      "hit_pct": 53.8,
-      "hit_xs_pct": 53.8,
+      "hit_pct": 53.9,
+      "hit_xs_pct": 53.9,
       "abs_up_pct": 62.5,
       "n": 957
      }
@@ -11387,7 +11387,7 @@
       "test_end": "2023-05-25",
       "train_rows": 8643,
       "test_bars": 191,
-      "ic": -0.0008,
+      "ic": -0.0006,
       "t": -0.01
      },
      {
@@ -11423,7 +11423,7 @@
       "test_end": "2025-12-17",
       "train_rows": 35905,
       "test_bars": 191,
-      "ic": 0.0484,
+      "ic": 0.0483,
       "t": 0.88
      },
      {
@@ -11435,7 +11435,7 @@
       "test_end": "2026-10-28",
       "train_rows": 44978,
       "test_bars": 192,
-      "ic": 0.0534,
+      "ic": 0.0535,
       "t": 0.83
      }
     ],
@@ -11489,7 +11489,7 @@
       "n_periods": 957,
       "gross_pct": 1.19,
       "net_pct": 0.86,
-      "hit_pct": 46.8,
+      "hit_pct": 46.9,
       "abs_up_pct": 61.7
      },
      {
@@ -11498,8 +11498,8 @@
       "n_periods": 957,
       "gross_pct": 1.35,
       "net_pct": 1.02,
-      "hit_pct": 51.2,
-      "abs_up_pct": 63.6
+      "hit_pct": 51.1,
+      "abs_up_pct": 63.5
      },
      {
       "decile": 7,
@@ -11534,7 +11534,7 @@
       "n_periods": 957,
       "gross_pct": 1.42,
       "net_pct": 1.09,
-      "hit_pct": 53.8,
+      "hit_pct": 53.9,
       "abs_up_pct": 62.5
      }
     ],
@@ -11545,7 +11545,7 @@
     "cost_level": "normal",
     "cost_tier": "core",
     "round_trip_bp": 33.12,
-    "ic_mean": 0.0198,
+    "ic_mean": 0.0199,
     "method": "expanding-window walk-forward; target rank-transformed within each training bar; purge = horizon, embargo = 10 bars; deciles formed on predicted rank within each test bar; one round trip charged per rebalance, two on the long-short spread"
    },
    "baselines": {
@@ -11954,21 +11954,21 @@
    "stock_model": {
     "10": {
      "ic": 0.0197,
-     "t": 1.12,
+     "t": 1.1,
      "skill": "none",
      "n": 54997,
      "model": "GradientBoosting"
     },
     "30": {
-     "ic": 0.0445,
+     "ic": 0.0468,
      "t": 1.31,
      "skill": "none",
      "n": 54137,
-     "model": "HistGradientBoosting"
+     "model": "GradientBoosting"
     },
     "90": {
-     "ic": 0.0602,
-     "t": 0.9,
+     "ic": 0.0609,
+     "t": 0.91,
      "skill": "none",
      "n": 51557,
      "model": "RandomForest"
@@ -12069,7 +12069,7 @@
     "days": 400,
     "first": "2026-09-25",
     "last": "2026-12-01",
-    "revisions": 431,
+    "revisions": 434,
     "verify": {
      "checked": 400,
      "verified": 307,
@@ -12137,7 +12137,7 @@
   },
   "arena": {
    "version": "v127",
-   "generated": "Tue Dec 01, 2026 03:31 IST",
+   "generated": "Tue Dec 01, 2026 04:44 IST",
    "asof": "2026-12-01",
    "forward": {
     "horizons": [
@@ -12835,64 +12835,64 @@
      "7": {
       "n_bars": 922,
       "n_periods": 131.7,
-      "policy_mean_pct": 0.147,
+      "policy_mean_pct": 0.146,
       "policy_t": 0.68,
       "policy_hit_pct": 51.6,
-      "ranker_mean_pct": 0.188,
-      "ranker_t": 0.77,
+      "ranker_mean_pct": 0.186,
+      "ranker_t": 0.76,
       "index_mean_pct": 0.272,
-      "long_short_mean_pct": -0.6,
-      "policy_minus_index_pct": -0.124,
-      "policy_minus_index_t": -0.68,
-      "policy_minus_ranker_pct": -0.041,
+      "long_short_mean_pct": -0.603,
+      "policy_minus_index_pct": -0.126,
+      "policy_minus_index_t": -0.69,
+      "policy_minus_ranker_pct": -0.04,
       "policy_minus_ranker_t": -0.31,
       "macro_layer_adds": false
      },
      "14": {
       "n_bars": 922,
       "n_periods": 65.9,
-      "policy_mean_pct": 0.71,
-      "policy_t": 1.57,
+      "policy_mean_pct": 0.705,
+      "policy_t": 1.56,
       "policy_hit_pct": 54.9,
-      "ranker_mean_pct": 0.687,
-      "ranker_t": 1.39,
+      "ranker_mean_pct": 0.681,
+      "ranker_t": 1.38,
       "index_mean_pct": 0.457,
-      "long_short_mean_pct": -0.34,
-      "policy_minus_index_pct": 0.253,
-      "policy_minus_index_t": 0.67,
-      "policy_minus_ranker_pct": 0.023,
+      "long_short_mean_pct": -0.346,
+      "policy_minus_index_pct": 0.248,
+      "policy_minus_index_t": 0.66,
+      "policy_minus_ranker_pct": 0.024,
       "policy_minus_ranker_t": 0.09,
       "macro_layer_adds": true
      },
      "28": {
       "n_bars": 922,
       "n_periods": 32.9,
-      "policy_mean_pct": 1.655,
+      "policy_mean_pct": 1.65,
       "policy_t": 1.77,
       "policy_hit_pct": 61.2,
-      "ranker_mean_pct": 1.739,
-      "ranker_t": 1.65,
+      "ranker_mean_pct": 1.732,
+      "ranker_t": 1.64,
       "index_mean_pct": 0.707,
-      "long_short_mean_pct": 0.401,
-      "policy_minus_index_pct": 0.947,
-      "policy_minus_index_t": 1.28,
-      "policy_minus_ranker_pct": -0.084,
+      "long_short_mean_pct": 0.395,
+      "policy_minus_index_pct": 0.943,
+      "policy_minus_index_t": 1.27,
+      "policy_minus_ranker_pct": -0.082,
       "policy_minus_ranker_t": -0.15,
       "macro_layer_adds": false
      },
      "56": {
       "n_bars": 922,
       "n_periods": 16.5,
-      "policy_mean_pct": 2.99,
+      "policy_mean_pct": 2.985,
       "policy_t": 1.62,
       "policy_hit_pct": 65.1,
-      "ranker_mean_pct": 3.107,
+      "ranker_mean_pct": 3.101,
       "ranker_t": 1.49,
       "index_mean_pct": 1.737,
-      "long_short_mean_pct": 0.897,
-      "policy_minus_index_pct": 1.252,
-      "policy_minus_index_t": 0.88,
-      "policy_minus_ranker_pct": -0.117,
+      "long_short_mean_pct": 0.891,
+      "policy_minus_index_pct": 1.248,
+      "policy_minus_index_t": 0.87,
+      "policy_minus_ranker_pct": -0.116,
       "policy_minus_ranker_t": -0.1,
       "macro_layer_adds": false
      }
@@ -12901,35 +12901,27 @@
   }
  },
  "predictions": {
-  "generated": "Tue Dec 01, 2026 03:31 IST",
+  "generated": "Tue Dec 01, 2026 04:44 IST",
   "data_source": "real",
   "horizons": {
    "2": {
-    "ic": 0.005,
+    "ic": 0.007,
     "top": [
      {
       "name": "Tata Steel",
-      "pred": 0.0047
+      "pred": 0.005
+     },
+     {
+      "name": "Titan",
+      "pred": 0.004
      },
      {
       "name": "HUL",
       "pred": 0.0039
      },
      {
-      "name": "Titan",
-      "pred": 0.0038
-     },
-     {
-      "name": "TCS",
-      "pred": 0.0032
-     },
-     {
-      "name": "Bajaj Finance",
-      "pred": 0.003
-     },
-     {
       "name": "HDFC Life",
-      "pred": 0.0029
+      "pred": 0.003
      },
      {
       "name": "HCL Tech",
@@ -12938,6 +12930,14 @@
      {
       "name": "IndusInd Bank",
       "pred": 0.0029
+     },
+     {
+      "name": "TCS",
+      "pred": 0.0028
+     },
+     {
+      "name": "Bajaj Finance",
+      "pred": 0.0028
      },
      {
       "name": "Britannia",
@@ -12945,52 +12945,52 @@
      },
      {
       "name": "Axis Bank",
-      "pred": 0.0026
+      "pred": 0.0027
      }
     ]
    },
    "3": {
-    "ic": -0.014,
+    "ic": -0.013,
     "top": [
      {
       "name": "Tata Steel",
-      "pred": 0.0102
+      "pred": 0.0111
      },
      {
       "name": "Titan",
-      "pred": 0.0078
-     },
-     {
-      "name": "HUL",
-      "pred": 0.0043
+      "pred": 0.0084
      },
      {
       "name": "HDFC Life",
-      "pred": 0.0041
+      "pred": 0.0049
      },
      {
-      "name": "TCS",
-      "pred": 0.0041
+      "name": "HUL",
+      "pred": 0.0045
+     },
+     {
+      "name": "Hindalco",
+      "pred": 0.0044
      },
      {
       "name": "IndusInd Bank",
+      "pred": 0.0042
+     },
+     {
+      "name": "TCS",
+      "pred": 0.0042
+     },
+     {
+      "name": "Wipro",
       "pred": 0.0041
      },
      {
-      "name": "HCL Tech",
-      "pred": 0.004
-     },
-     {
-      "name": "Bajaj Auto",
-      "pred": 0.0036
-     },
-     {
       "name": "Britannia",
-      "pred": 0.0036
+      "pred": 0.0039
      },
      {
-      "name": "Axis Bank",
-      "pred": 0.0034
+      "name": "HCL Tech",
+      "pred": 0.0037
      }
     ]
    },
@@ -12999,43 +12999,43 @@
     "top": [
      {
       "name": "Tata Steel",
-      "pred": 0.0234
-     },
-     {
-      "name": "Titan",
-      "pred": 0.0088
+      "pred": 0.0212
      },
      {
       "name": "Bajaj Finance",
-      "pred": 0.0088
+      "pred": 0.0086
      },
      {
-      "name": "Hindalco",
-      "pred": 0.0084
-     },
-     {
-      "name": "Bajaj Auto",
-      "pred": 0.0078
-     },
-     {
-      "name": "Wipro",
-      "pred": 0.0072
-     },
-     {
-      "name": "TCS",
-      "pred": 0.0072
+      "name": "Titan",
+      "pred": 0.0085
      },
      {
       "name": "IndusInd Bank",
+      "pred": 0.0084
+     },
+     {
+      "name": "Hindalco",
+      "pred": 0.008
+     },
+     {
+      "name": "Bajaj Auto",
+      "pred": 0.0079
+     },
+     {
+      "name": "Wipro",
       "pred": 0.007
      },
      {
       "name": "HCL Tech",
-      "pred": 0.0069
+      "pred": 0.0067
      },
      {
-      "name": "Adani Ports",
+      "name": "TCS",
       "pred": 0.0066
+     },
+     {
+      "name": "HUL",
+      "pred": 0.0063
      }
     ]
    }
